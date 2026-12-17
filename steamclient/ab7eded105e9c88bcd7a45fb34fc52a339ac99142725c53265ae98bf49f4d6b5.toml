@@ -14,14 +14,14 @@ interface_id = 1
 vtable_rva = "0x151C4E8"
 
 [IClientUser.GetAppOwnershipTicketExtendedData]
-method_index = 105
+method_index = 106
 funcHash = "0xC7E71244"
 target_rva = "0x83EDC0"
 fencepost = "0xC844D740"
 argc = 2
 
 [IClientUser.GetEncryptedAppTicket]
-method_index = 121
+method_index = 122
 funcHash = "0xE0468CB5"
 target_rva = "0x851950"
 fencepost = "0xE0B84102"
@@ -35,7 +35,7 @@ fencepost = "0xD7058CA5"
 argc = 0
 
 [IClientUser.RequestEncryptedAppTicket]
-method_index = 120
+method_index = 121
 funcHash = "0x25D6BB1C"
 target_rva = "0x9429D0"
 fencepost = "0x2646F563"
